@@ -106,8 +106,15 @@ Scripts for creating and running inference with dummy models are stored in the `
 
 # Citation
 If you use this repository, please cite:
+```bibtex
+@article{sato2026artificial,
+  title={Artificial Intelligence--Enhanced Auscultation to Identify Left Ventricular Dysfunction—Development and External Validation in Prospective Multicenter Studies},
+  author={Sato, Eiichiro and Izumi, Yuki and Saito, Yuki and Saijo, Yoshihito and Kitai, Takeshi and Hayashida, Akihiro and Murata, Azusa and Kaneko, Tomohiro and Sakamoto, Akira and Sakamoto, Takahiro and others},
+  journal={NEJM AI},
+  volume={3},
+  number={11},
+  pages={AIoa2600258},
+  year={2026},
+  publisher={Massachusetts Medical Society}
+}
 ```
-Sato et al. Artificial Intelligence–Enhanced Auscultation to Identify Left Ventricular Dysfunction: Development and External Validation in Prospective Multicenter Studies. [Journal/status to be updated].
-```
-
-
